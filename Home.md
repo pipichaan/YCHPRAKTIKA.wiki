@@ -1,1 +1,1 @@
-Welcome to the YCHPRAKTIKA wiki!
+Проект учебной практики.
